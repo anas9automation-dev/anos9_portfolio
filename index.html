@@ -1,0 +1,773 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>مطور أتمتة AI | n8n & AI Systems</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Tajawal:wght@300;400;500;700;800;900&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- ===== NAV ===== -->
+<nav class="navbar" id="navbar">
+  <div class="nav-container">
+    <div class="nav-logo">
+      <span class="logo-bracket">[</span>
+      <span class="logo-text">AI<span class="logo-dot">.</span>Dev</span>
+      <span class="logo-bracket">]</span>
+    </div>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">من أنا</a></li>
+      <li><a href="#services">الخدمات</a></li>
+      <li><a href="#projects">المشاريع</a></li>
+      <li><a href="#process">كيف أعمل</a></li>
+      <li><a href="#pricing">الأسعار</a></li>
+      <li><a href="#contact">تواصل</a></li>
+    </ul>
+    <button class="nav-cta" onclick="scrollToSection('contact')">ابدأ مشروعك</button>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="hero">
+  <canvas id="particleCanvas"></canvas>
+  <div class="hero-grid-overlay"></div>
+  <div class="hero-content">
+    <div class="hero-badge reveal">
+      <span class="badge-dot"></span>
+      متاح للمشاريع الجديدة
+    </div>
+    <h1 class="hero-title reveal">
+      <span class="title-line">مطور أتمتة</span>
+      <span class="title-line gradient-text">n8n والذكاء الاصطناعي</span>
+    </h1>
+    <p class="hero-desc reveal">
+      أبني أنظمة تُشغّل نفسها بنفسها — باستخدام AI و APIs و n8n<br/>
+      <strong>أوقف العمل اليدوي. وسّع أعمالك. نم وهي تعمل.</strong>
+    </p>
+    <div class="hero-stats reveal">
+      <div class="stat">
+        <span class="stat-num" data-target="50">0</span><span>+</span>
+        <span class="stat-label">مشروع مكتمل</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="80">0</span><span>%</span>
+        <span class="stat-label">توفير في الوقت</span>
+      </div>
+      <div class="stat-divider"></div>
+      <div class="stat">
+        <span class="stat-num" data-target="45">0</span><span>+</span>
+        <span class="stat-label">عميل راضٍ</span>
+      </div>
+    </div>
+    <div class="hero-actions reveal">
+      <button class="btn-primary" onclick="scrollToSection('projects')">
+        <span>عرض المشاريع</span>
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+      </button>
+      <button class="btn-secondary" onclick="scrollToSection('contact')">
+        <span>تواصل معي</span>
+      </button>
+    </div>
+    <div class="tech-stack reveal">
+      <span>n8n</span><span>OpenAI</span><span>LangChain</span><span>Gemini</span><span>Docker</span><span>APIs</span>
+    </div>
+  
+    </div>
+  <div class="hero-visual">
+    <div class="flow-diagram">
+      <div class="flow-node node-1 pulse">CRM</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node node-ai pulse-delay">AI</div>
+      <div class="flow-arrow">→</div>
+      <div class="flow-node node-2 pulse">n8n</div>
+      <div class="flow-arrow arrow-down">↓</div>
+      <div class="flow-row">
+        <div class="flow-node node-3 pulse-delay">WhatsApp</div>
+        <div class="flow-node node-4 pulse">Email</div>
+        <div class="flow-node node-5 pulse-delay">Slack</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== ABOUT ===== -->
+<section class="about section" id="about">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">من أنا</span>
+      <h2>لا أبني مواقع فقط<br/><span class="gradient-text">أبني أنظمة تعمل بدونك</span></h2>
+    </div>
+    <div class="about-grid">
+      <div class="about-photo reveal">
+        <div class="photo-wrapper">
+          <div class="photo-glow"></div>
+          <img src="صورة واتساب بتاريخ 2025-12-11 في 11.30.33_3e797645.jpg" alt="أنس عمر" class="profile-photo" />
+          <div class="photo-badge">
+            <span class="badge-dot"></span>
+            متاح للعمل
+          </div>
+          <div class="photo-ring"></div>
+        </div>
+      </div>
+      <div class="about-text reveal">
+        <p class="about-quote">"أسمي انس عمر حسين عمر ،انا لا أبني مواقع فقط، بل أبني أنظمة توفر الوقت وتزيد الأرباح وتقلل العمل اليدوي".</p>
+        <p>مطور متخصص في بناء أنظمة أتمتة ذكية تجمع بين قوة <strong>n8n</strong> وإمكانيات <strong>الذكاء الاصطناعي</strong>. أحول العمليات اليدوية المتكررة إلى سير عمل تلقائية تعمل على مدار الساعة.</p>
+        <p>أعمل مع الشركات والمؤسسات لتصميم حلول تقنية مخصصة تناسب طبيعة عملها وتحقق نتائج قابلة للقياس.</p>
+        <div class="about-skills">
+          <div class="skill-tag"><span class="skill-icon">⚡</span> n8n Expert</div>
+          <div class="skill-tag"><span class="skill-icon">🤖</span> AI Integration</div>
+          <div class="skill-tag"><span class="skill-icon">🏗️</span> SaaS Architecture</div>
+          <div class="skill-tag"><span class="skill-icon">🔗</span> API Design</div>
+          <div class="skill-tag"><span class="skill-icon">🐳</span> Docker / VPS</div>
+          <div class="skill-tag"><span class="skill-icon">📊</span> CRM Systems</div>
+        </div>
+      </div>
+      <div class="about-cards reveal">
+        <div class="glass-card about-card">
+          <div class="card-icon">⚡</div>
+          <h3>Automation Systems</h3>
+          <p>أتمتة كاملة لعمليات الأعمال من CRM إلى التسويق والمبيعات</p>
+        </div>
+        <div class="glass-card about-card">
+          <div class="card-icon">🧠</div>
+          <h3>AI Integrations</h3>
+          <p>دمج OpenAI وGemini وLangChain في سير عمل ذكية ومتكاملة</p>
+        </div>
+        <div class="glass-card about-card">
+          <div class="card-icon">🏢</div>
+          <h3>SaaS Architecture</h3>
+          <p>تصميم أنظمة SaaS متكاملة للمكاتب والعيادات والعقارات والمتاجر</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICES ===== -->
+<section class="services section" id="services">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">الخدمات</span>
+      <h2>ماذا أبني <span class="gradient-text">لك؟</span></h2>
+    </div>
+    <div class="services-grid">
+      <div class="glass-card service-card reveal">
+        <div class="service-icon">🔄</div>
+        <h3>Business Automation Systems</h3>
+        <div class="service-block problem">
+          <span class="block-label">المشكلة</span>
+          <p>مئات المهام اليدوية تستنزف وقت فريقك يومياً</p>
+        </div>
+        <div class="service-block solution">
+          <span class="block-label">الحل</span>
+          <p>Workflows متكاملة في n8n تربط كل أدواتك وتشغّل العمليات تلقائياً</p>
+        </div>
+        <div class="service-block result">
+          <span class="block-label">النتيجة</span>
+          <p>توفير 70%+ من الوقت وتقليل الأخطاء البشرية إلى الصفر</p>
+        </div>
+      </div>
+      <div class="glass-card service-card reveal">
+        <div class="service-icon">🤖</div>
+        <h3>AI Chatbots & Agents</h3>
+        <div class="service-block problem">
+          <span class="block-label">المشكلة</span>
+          <p>العملاء يحتاجون ردوداً فورية على مدار الساعة بدون موظف</p>
+        </div>
+        <div class="service-block solution">
+          <span class="block-label">الحل</span>
+          <p>بوت ذكي على واتساب وموقعك يفهم السياق ويرد بدقة عالية</p>
+        </div>
+        <div class="service-block result">
+          <span class="block-label">النتيجة</span>
+          <p>رضا عملاء أعلى وتقليل عبء خدمة العملاء بنسبة 80%</p>
+        </div>
+      </div>
+      <div class="glass-card service-card reveal">
+        <div class="service-icon">📈</div>
+        <h3>CRM & Lead Generation</h3>
+        <div class="service-block problem">
+          <span class="block-label">المشكلة</span>
+          <p>العملاء المحتملون يضيعون بين منصات متعددة بدون متابعة</p>
+        </div>
+        <div class="service-block solution">
+          <span class="block-label">الحل</span>
+          <p>نظام CRM متكامل يجمع كل العملاء ويتابعهم أوتوماتيكياً</p>
+        </div>
+        <div class="service-block result">
+          <span class="block-label">النتيجة</span>
+          <p>زيادة معدل التحويل ومضاعفة إيراداتك من نفس العملاء</p>
+        </div>
+      </div>
+      <div class="glass-card service-card reveal">
+        <div class="service-icon">🏗️</div>
+        <h3>SaaS Workflow Design</h3>
+        <div class="service-block problem">
+          <span class="block-label">المشكلة</span>
+          <p>بيزنسك يعمل يدوياً ولا يمكن توسيعه بدون موظفين جدد</p>
+        </div>
+        <div class="service-block solution">
+          <span class="block-label">الحل</span>
+          <p>بناء نظام SaaS كامل يتعامل مع الحجم المتزايد تلقائياً</p>
+        </div>
+        <div class="service-block result">
+          <span class="block-label">النتيجة</span>
+          <p>نمو قابل للتوسع بدون تكاليف إضافية في الموارد البشرية</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROJECTS ===== -->
+<section class="projects section" id="projects">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">المشاريع</span>
+      <h2>Case Studies <span class="gradient-text">حقيقية</span></h2>
+    </div>
+    <div class="filter-bar reveal">
+      <button class="filter-btn active" data-filter="all">الكل</button>
+      <button class="filter-btn" data-filter="ai">AI</button>
+      <button class="filter-btn" data-filter="automation">Automation</button>
+      <button class="filter-btn" data-filter="saas">SaaS</button>
+      <button class="filter-btn" data-filter="n8n">n8n</button>
+    </div>
+    <div class="projects-grid" id="projectsGrid">
+
+      <div class="glass-card project-card reveal" data-categories="ai automation n8n">
+        <div class="project-header">
+          <div class="project-icon">⚖️</div>
+          <div class="project-tags">
+            <span class="tag">n8n</span><span class="tag">AI</span><span class="tag">Automation</span>
+          </div>
+        </div>
+        <h3>نظام توليد عملاء لمكاتب المحاماة</h3>
+        <div class="project-detail">
+          <div class="detail-row">
+            <span class="detail-label">🔴 المشكلة</span>
+            <p>المكتب يتلقى استفسارات عشوائية لا يتم متابعتها وتضيع بين الإيميلات</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🟢 الحل</span>
+            <p>Workflow في n8n يجمع الاستفسارات، يصنّفها بالـ AI، ويرسل رداً فورياً وتقريراً للمحامي</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🏆 النتيجة</span>
+            <p>زيادة 3× في معدل تحويل الاستفسارات لعقود موقّعة</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span>n8n</span><span>OpenAI GPT-4</span><span>Gmail API</span><span>Notion</span>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal" data-categories="ai automation n8n saas">
+        <div class="project-header">
+          <div class="project-icon">💬</div>
+          <div class="project-tags">
+            <span class="tag">n8n</span><span class="tag">AI</span><span class="tag">SaaS</span>
+          </div>
+        </div>
+        <h3>نظام WhatsApp CRM الذكي</h3>
+        <div class="project-detail">
+          <div class="detail-row">
+            <span class="detail-label">🔴 المشكلة</span>
+            <p>فريق المبيعات يرد يدوياً على مئات الرسائل يومياً ويفقد العملاء الساخنين</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🟢 الحل</span>
+            <p>بوت واتساب متكامل مع CRM يصنّف العملاء ويرد ذكياً ويحدّث السجلات أوتوماتيكياً</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🏆 النتيجة</span>
+            <p>تقليل وقت الاستجابة من 3 ساعات إلى 3 ثوانٍ</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span>n8n</span><span>WhatsApp API</span><span>LangChain</span><span>Airtable</span>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal" data-categories="ai automation">
+        <div class="project-header">
+          <div class="project-icon">✍️</div>
+          <div class="project-tags">
+            <span class="tag">AI</span><span class="tag">Automation</span>
+          </div>
+        </div>
+        <h3>محرك إنشاء المحتوى بالذكاء الاصطناعي</h3>
+        <div class="project-detail">
+          <div class="detail-row">
+            <span class="detail-label">🔴 المشكلة</span>
+            <p>إنتاج المحتوى يستغرق ساعات يومياً ويعتمد على كتّاب مرتفعي التكلفة</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🟢 الحل</span>
+            <p>نظام ينتج 50+ منشور أسبوعياً بأسلوب العلامة التجارية وينشرها تلقائياً</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🏆 النتيجة</span>
+            <p>توفير $2000+ شهرياً وثلاثة أضعاف معدل النشر</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span>GPT-4</span><span>Gemini</span><span>n8n</span><span>Buffer API</span>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal" data-categories="saas n8n automation">
+        <div class="project-header">
+          <div class="project-icon">🏥</div>
+          <div class="project-tags">
+            <span class="tag">SaaS</span><span class="tag">n8n</span><span class="tag">Automation</span>
+          </div>
+        </div>
+        <h3>نظام حجز مواعيد للعيادات</h3>
+        <div class="project-detail">
+          <div class="detail-row">
+            <span class="detail-label">🔴 المشكلة</span>
+            <p>الاستقبال يقضي 4 ساعات يومياً في إدارة المواعيد والتذكير بها</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🟢 الحل</span>
+            <p>منظومة حجز ذاتي مع تذكيرات واتساب وإيميل وربط مع التقويم وملف المريض</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🏆 النتيجة</span>
+            <p>تقليل الغيابات 60% وتوفير موظف كامل من عبء الاستقبال</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span>n8n</span><span>Calendly API</span><span>WhatsApp</span><span>Google Cal</span>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal" data-categories="saas ai">
+        <div class="project-header">
+          <div class="project-icon">🏘️</div>
+          <div class="project-tags">
+            <span class="tag">SaaS</span><span class="tag">AI</span>
+          </div>
+        </div>
+        <h3>منصة إدارة العقارات الذكية</h3>
+        <div class="project-detail">
+          <div class="detail-row">
+            <span class="detail-label">🔴 المشكلة</span>
+            <p>إدارة مئات العقارات والعملاء يدوياً مع ضياع الفرص البيعية</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🟢 الحل</span>
+            <p>نظام SaaS يطابق العملاء مع العقارات أوتوماتيكياً ويرسل عروضاً مخصصة</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🏆 النتيجة</span>
+            <p>مضاعفة نسبة إتمام الصفقات في أول شهرين</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span>n8n</span><span>OpenAI</span><span>Supabase</span><span>WhatsApp</span>
+        </div>
+      </div>
+
+      <div class="glass-card project-card reveal" data-categories="automation n8n saas">
+        <div class="project-header">
+          <div class="project-icon">🛒</div>
+          <div class="project-tags">
+            <span class="tag">n8n</span><span class="tag">Automation</span><span class="tag">SaaS</span>
+          </div>
+        </div>
+        <h3>أتمتة المتجر الإلكتروني الكاملة</h3>
+        <div class="project-detail">
+          <div class="detail-row">
+            <span class="detail-label">🔴 المشكلة</span>
+            <p>معالجة الطلبات والمرتجعات والمخزون تستهلك فريقاً كاملاً</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🟢 الحل</span>
+            <p>Workflow متكامل يربط المتجر مع المخزون والشحن والمحاسبة تلقائياً</p>
+          </div>
+          <div class="detail-row">
+            <span class="detail-label">🏆 النتيجة</span>
+            <p>تقليل التكاليف التشغيلية 55% مع تحسين تجربة العميل</p>
+          </div>
+        </div>
+        <div class="project-stack">
+          <span>n8n</span><span>Shopify API</span><span>Odoo</span><span>Stripe</span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== PROCESS ===== -->
+<section class="process section" id="process">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">كيف أعمل</span>
+      <h2>من الفكرة إلى <span class="gradient-text">النظام الحي</span></h2>
+    </div>
+    <div class="timeline">
+      <div class="timeline-item reveal" data-step="01">
+        <div class="timeline-icon">🔍</div>
+        <div class="timeline-content glass-card">
+          <h3>تحليل المشروع</h3>
+          <p>نفهم عمليات بيزنسك الحالية ونحدد نقاط الألم وفرص الأتمتة بدقة</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-step="02">
+        <div class="timeline-icon">📐</div>
+        <div class="timeline-content glass-card">
+          <h3>تصميم Workflow</h3>
+          <p>نرسم خريطة كاملة لسير العمل قبل بناء أي كود — خطوة بخطوة</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-step="03">
+        <div class="timeline-icon">⚙️</div>
+        <div class="timeline-content glass-card">
+          <h3>بناء النظام في n8n</h3>
+          <p>بناء الـ Workflows وربط الأدوات والـ Nodes بشكل احترافي ومنظم</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-step="04">
+        <div class="timeline-icon">🔗</div>
+        <div class="timeline-content glass-card">
+          <h3>ربط APIs</h3>
+          <p>تكامل مع كل الأدوات التي تستخدمها — واتساب، CRM، إيميل، وغيرها</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-step="05">
+        <div class="timeline-icon">🚀</div>
+        <div class="timeline-content glass-card">
+          <h3>النشر على VPS / Docker</h3>
+          <p>نشر النظام على سيرفر مستقر مع monitoring وbackup تلقائي</p>
+        </div>
+      </div>
+      <div class="timeline-item reveal" data-step="06">
+        <div class="timeline-icon">📈</div>
+        <div class="timeline-content glass-card">
+          <h3>التحسين والتطوير</h3>
+          <p>مراقبة الأداء وتحسين مستمر للنظام بعد الإطلاق</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== PRICING ===== -->
+<section class="pricing section" id="pricing">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">الأسعار</span>
+      <h2>استثمر في <span class="gradient-text">نظام يعمل بدونك</span></h2>
+    </div>
+    <div class="pricing-toggle reveal">
+      <span class="toggle-label" id="label-monthly">شهري</span>
+      <button class="toggle-switch" id="pricingToggle" onclick="togglePricing()">
+        <span class="toggle-thumb"></span>
+      </button>
+      <span class="toggle-label" id="label-onetime">دفعة واحدة</span>
+    </div>
+    <div class="pricing-grid">
+      <div class="glass-card pricing-card reveal">
+        <div class="pricing-header">
+          <span class="pricing-tier">Starter</span>
+          <h3>Automation</h3>
+          <div class="price">
+            <span class="price-currency">EGP</span>
+            <span class="price-amount monthly-price">+1000</span>
+            <span class="price-amount onetime-price hidden">+10000</span>
+            <span class="price-period monthly-price">/شهر</span>
+          </div>
+          <p>للشركات الصغيرة والمشاريع الفردية</p>
+        </div>
+        <ul class="pricing-features">
+          <li>✅ حتى 3 Workflows</li>
+          <li>✅ ربط حتى 5 APIs</li>
+          <li>✅ بوت واتساب بسيط</li>
+          <li>✅ تقارير أسبوعية</li>
+          <li>✅ دعم تقني شهر</li>
+          <li class="disabled">❌ AI Integration متقدم</li>
+          <li class="disabled">❌ SaaS Dashboard</li>
+        </ul>
+        <button class="btn-outline" onclick="scrollToSection('contact')">ابدأ الآن</button>
+      </div>
+
+      <div class="glass-card pricing-card featured reveal">
+        <div class="featured-badge">الأكثر طلباً ⭐</div>
+        <div class="pricing-header">
+          <span class="pricing-tier">Business</span>
+          <h3>System</h3>
+          <div class="price">
+            <span class="price-currency">EGP</span>
+            <span class="price-amount monthly-price">+2500</span>
+            <span class="price-amount onetime-price hidden">+25000</span>
+            <span class="price-period monthly-price">/شهر</span>
+          </div>
+          <p>للشركات المتوسطة والمكاتب المتخصصة</p>
+        </div>
+        <ul class="pricing-features">
+          <li>✅ Workflows غير محدودة</li>
+          <li>✅ ربط APIs غير محدود</li>
+          <li>✅ AI Chatbot متقدم</li>
+          <li>✅ CRM متكامل</li>
+          <li>✅ تقارير يومية + Dashboard</li>
+          <li>✅ دعم تقني 3 أشهر</li>
+          <li class="disabled">❌ White-label SaaS</li>
+        </ul>
+        <button class="btn-primary" onclick="scrollToSection('contact')">ابدأ الآن</button>
+      </div>
+
+      <div class="glass-card pricing-card reveal">
+        <div class="pricing-header">
+          <span class="pricing-tier">Full</span>
+          <h3>SaaS Setup</h3>
+          <div class="price">
+            <span class="price-currency">EGP</span>
+            <span class="price-amount monthly-price">+6000</span>
+            <span class="price-amount onetime-price hidden">+60000</span>
+            <span class="price-period monthly-price">/شهر</span>
+          </div>
+          <p>للشركات الكبيرة والمنتجات SaaS</p>
+        </div>
+        <ul class="pricing-features">
+          <li>✅ نظام SaaS كامل</li>
+          <li>✅ Multi-tenant Architecture</li>
+          <li>✅ AI Agents متقدمة</li>
+          <li>✅ White-label Dashboard</li>
+          <li>✅ VPS + Docker Setup</li>
+          <li>✅ دعم تقني 6 أشهر</li>
+          <li>✅ Training للفريق</li>
+        </ul>
+        <button class="btn-outline" onclick="scrollToSection('contact')">تواصل للتفاصيل</button>
+      </div>
+    </div>
+  </div>
+  <div class="pricing-note">
+    💡 <strong>ملاحظة مهمة</strong><br>
+    تتوفر أنظمة وحلول بأسعار أقل حسب حجم الـ Automation
+    وعدد الـ Workflows والتكاملات المطلوبة داخل النظام.
+</div>
+
+</section>
+<div id="loader">
+  <div class="loader-logo">
+      ANAS.AI
+  </div>
+</div>
+
+<!-- ===== TESTIMONIALS ===== -->
+<section class="testimonials section" id="testimonials">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">آراء العملاء</span>
+      <h2>ماذا يقول <span class="gradient-text">عملاؤنا؟</span></h2>
+    </div>
+    <div class="testimonials-grid">
+      <div class="glass-card testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"تم أتمتة كل العمليات لدينا في أقل من شهر. الآن المكتب يعمل حتى في الإجازات!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">أ</div>
+          <div>
+            <strong>محمود الرحماني</strong>
+            <span>مدير مكتب محاماة</span>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"وفرنا 70% من وقت الفريق اليدوي. الـ WhatsApp Bot يرد على العملاء أفضل منا!"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">س</div>
+          <div>
+            <strong>سارة محمد</strong>
+            <span>صاحبة متجر إلكتروني</span>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"النظام رائع ومحترف. الحجوزات والتذكيرات تعمل تلقائياً وراحتنا من عبء التنسيق"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">م</div>
+          <div>
+            <strong>د. محمد فرحات</strong>
+            <span>طبيب واستشاري</span>
+          </div>
+        </div>
+      </div>
+      <div class="glass-card testimonial-card reveal">
+        <div class="testimonial-stars">★★★★★</div>
+        <p>"ROI ممتاز. النظام يولّد عملاء جدد أثناء نومي. أنصح كل شركة عقارية بهذا"</p>
+        <div class="testimonial-author">
+          <div class="author-avatar">خ</div>
+          <div>
+            <strong>خالد مجدي</strong>
+            <span>مدير شركة عقارات</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACT ===== -->
+<section class="contact section" id="contact">
+  <div class="container">
+    <div class="section-header reveal">
+      <span class="section-tag">تواصل</span>
+      <h2>هل أنت جاهز لـ <span class="gradient-text">أتمتة بيزنسك؟</span></h2>
+      <p>أخبرني عن مشروعك وسأعود إليك خلال 24 ساعة بخطة مقترحة مجانية</p>
+    </div>
+    <div class="contact-grid">
+      <div class="contact-form-wrapper reveal">
+        <form class="contact-form glass-card" id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-group">
+            <label>الاسم الكامل</label>
+            <input type="text" name="name"  placeholder="اسمك" required />
+          </div>
+          <div class="form-group">
+            <label>البريد الإلكتروني</label>
+            <input type="email" name="email" placeholder="email@domain.com" required />
+          </div>
+          <div class="form-group">
+            <label>نوع المشروع</label>
+            <select name="projectype">
+              <option value="">اختر نوع المشروع</option>
+              <option>أتمتة الأعمال</option>
+              <option>AI Chatbot</option>
+              <option>CRM System</option>
+              <option>SaaS كامل</option>
+              <option>أخرى</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>تفاصيل المشروع</label>
+            <textarea name="message" placeholder="أخبرني عن تحديات بيزنسك وما تريد أتمتته..." rows="4" required></textarea>
+          </div>
+          <button type="submit" class="btn-primary full-width">
+            <span>أرسل الطلب</span>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+          </button>
+          <div class="form-success hidden" id="formSuccess">
+            ✅ تم استلام رسالتك! سأتواصل معك قريباً.
+          </div>
+        </form>
+      </div>
+      <div class="contact-info reveal">
+        <div class="contact-options">
+          <a href="https://wa.me/966XXXXXXXXX" class="contact-option whatsapp glass-card" target="_blank">
+            <div class="option-icon">💬</div>
+            <div>
+              <strong>واتساب</strong>
+              <span>رد فوري خلال دقائق</span>
+            </div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="mailto:your@email.com" class="contact-option email glass-card">
+            <div class="option-icon">📧</div>
+            <div>
+              <strong>البريد الإلكتروني</strong>
+              <span>anas9.automation@gmail.com</span>
+            </div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+          <a href="#" class="contact-option calendly glass-card">
+            <div class="option-icon">📅</div>
+            <div>
+              <strong>احجز استشارة مجانية</strong>
+              <span>30 دقيقة لمناقشة مشروعك</span>
+            </div>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+        <div class="contact-promise glass-card">
+          <h4>⚡ وعدي لك</h4>
+          <ul>
+            <li>✅ رد خلال 24 ساعة</li>
+            <li>✅ استشارة أولى مجانية</li>
+            <li>✅ خطة مقترحة مفصّلة</li>
+            <li>✅ لا التزام قبل الاتفاق</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer-content">
+      <div class="footer-brand">
+        <div class="nav-logo">
+          <span class="logo-bracket">[</span>
+          <span class="logo-text">AI<span class="logo-dot">.</span>Dev</span>
+          <span class="logo-bracket">]</span>
+        </div>
+        <p>مطور أتمتة متخصص في n8n والذكاء الاصطناعي</p>
+      </div>
+      <div class="footer-links">
+        <a href="#about">من أنا</a>
+        <a href="#services">الخدمات</a>
+        <a href="#projects">المشاريع</a>
+        <a href="#pricing">الأسعار</a>
+        <a href="#contact">تواصل</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 AI.Dev — بُني بـ ❤️ وكثير من الـ Workflows</p>
+    </div>
+  </div>
+</footer>
+
+<!-- ===== AI CHAT WIDGET ===== -->
+<div class="chat-widget" id="chatWidget">
+  <div class="chat-window glass-card" id="chatWindow">
+    <div class="chat-header">
+      <div class="chat-header-info">
+        <div class="chat-avatar pulse">AI</div>
+        <div>
+          <strong>ANO9S AI</strong>
+          <span class="online-status">متصل الآن</span>
+        </div>
+      </div>
+      <button onclick="toggleChat()" class="chat-close">✕</button>
+    </div>
+    <div class="chat-messages" id="chatMessages">
+      <div class="chat-msg bot">
+        <div class="msg-bubble">مرحباً! 👋 أنا هنا لأجيب على أسئلتك عن خدمات الأتمتة. كيف يمكنني مساعدتك؟</div>
+      </div>
+    </div>
+    <div class="chat-quick-replies">
+      <button onclick="quickReply('ما هي خدماتك؟')">الخدمات</button>
+      <button onclick="quickReply('كم السعر؟')">الأسعار</button>
+      <button onclick="quickReply('رقم التواصل')">تواصل 📞</button>
+      <button onclick="quickReply('رقم الكاش')">الدفع 💳</button>
+    </div>
+    <div class="chat-input-row">
+      <input type="text" id="chatInput" placeholder="اكتب رسالتك..." onkeypress="handleChatKey(event)" />
+      <button onclick="sendMessage()" class="chat-send">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 2L11 13M22 2l-7 20-4-9-9-4 20-7z"/></svg>
+      </button>
+    </div>
+  </div>
+  <button class="chat-toggle" onclick="toggleChat()" id="chatToggle">
+    <span class="chat-icon">💬</span>
+    <span class="chat-badge">1</span>
+  </button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
